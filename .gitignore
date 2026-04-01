@@ -1,0 +1,65 @@
+# =========================
+# Archivos del sistema
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Archivos de entorno
+# =========================
+.env
+
+
+# =========================
+# Logs
+# =========================
+application/logs/*
+!application/logs/index.html
+
+# =========================
+# Cache
+# =========================
+application/cache/*
+!application/cache/index.html
+
+# =========================
+# Archivos subidos (uploads)
+# =========================
+uploads/*
+!uploads/index.html
+
+# =========================
+# Dependencias (si usas composer)
+# =========================
+vendor/
+
+# =========================
+# Node (si usas frontend)
+# =========================
+node_modules/
+
+# =========================
+# Archivos de configuración local
+# =========================
+application/config/development/
+application/config/testing/
+
+# =========================
+# Backups y temporales
+# =========================
+*.zip
+*.tar.gz
+*.sql
+*.bak
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Archivos ocultos de sistema
+# =========================
+*.log
+*.tmp
