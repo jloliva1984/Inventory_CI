@@ -85,6 +85,7 @@
               </ul>
             </li>
           <?php endif; ?>
+
           <?php if($user_permission): ?>
           <?php if(in_array('createUser', $user_permission) || in_array('updateUser', $user_permission) || in_array('viewUser', $user_permission) || in_array('deleteUser', $user_permission)): ?>
             <li class="treeview" id="mainUserNav">
@@ -127,18 +128,16 @@
             </li>
           <?php endif; ?>
 
-         <!--  <?php if(in_array('viewReports', $user_permission)): ?>
-            <li id="reportNav">
-              <a href="<?php echo base_url('reports/') ?>">
-                <i class="glyphicon glyphicon-stats"></i> <span>Reports</span>
-              </a>
-            </li>
-          <?php endif; ?> -->
-
-
           <?php if(in_array('updateCompany', $user_permission)): ?>
             <li id="companyNav"><a href="<?php echo base_url('Controller_Company/') ?>"><i class="fa fa-bank"></i> <span>Company</span></a></li>
           <?php endif; ?>
+
+          <!-- Maintenance Report: visible to all logged-in users -->
+          <li id="maintenanceNav">
+            <a href="<?php echo base_url('Controller_Maintenance/') ?>">
+              <i class="fa fa-wrench"></i> <span>Maintenance Report</span>
+            </a>
+          </li>
 
         <?php endif; ?>
         <!-- user permission info -->
